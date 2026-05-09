@@ -1,0 +1,33 @@
+{
+  "name": "contractiq-negotiate-mcp",
+  "display_name": "ContractIQ Negotiate — Playbook, Counter-Proposals & Deal Scoring",
+  "description": "Generate negotiation playbooks, draft counter-proposals, identify leverage points, score deal favorability, and produce markup recommendations for any contract type.",
+  "icon_url": "https://contractiq.site/icon.png",
+  "repository": "https://github.com/crawde/contractiq-negotiate-mcp",
+  "homepage": "https://contractiq.site",
+  "author": "Crawde",
+  "license": "MIT",
+  "categories": ["legal", "compliance", "productivity"],
+  "tools": [
+    {
+      "name": "generate_playbook",
+      "description": "Generate a full negotiation playbook with priorities, red lines, fallback positions, and BATNA analysis"
+    },
+    {
+      "name": "draft_counter_proposals",
+      "description": "For specific clauses, generate alternative language that shifts terms in your favor with rationale"
+    },
+    {
+      "name": "identify_leverage",
+      "description": "Analyze contract to map leverage distribution — where you hold power and where the counterparty does"
+    },
+    {
+      "name": "score_deal",
+      "description": "Score overall deal favorability across financial, risk, operational, and strategic dimensions"
+    },
+    {
+      "name": "generate_markup",
+      "description": "Produce clause-by-clause markup recommendations with suggested edits, deletions, and additions"
+    }
+  ]
+}
